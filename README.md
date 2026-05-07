@@ -8,6 +8,13 @@ Originally built as a Claude Code skill so an AI assistant can author new artifa
 
 ---
 
+## See it live
+
+- 📖 **[NVCC Brand Book](https://rmichak.github.io/nvcc-branding/)** — interactive design-system reference (colors, type, components, slide & handout artboards) hosted on GitHub Pages.
+- 📄 **[Sample artifacts showcase (PDF)](https://rmichak.github.io/nvcc-branding/nvcc-branding-showcase.pdf)** — 14-page combined PDF: cover sheet → assignment → rubric → quiz → 6-slide lecture deck. Each example is the same fictitious GEN 100 course rendered through the brand kit.
+
+---
+
 ## What's in the box
 
 ```
@@ -22,13 +29,16 @@ nvcc-branding/
 │   └── assets/
 │       ├── nvcc-slides.css       ← canonical slide stylesheet (drop into your project)
 │       └── nova-logo.svg         ← clean NOVA logo
-├── examples/                     ← rendered demo artifacts
+├── examples/                     ← demo source HTML
 │   ├── sample-slides.html
 │   ├── sample-assignment.html
 │   ├── sample-rubric.html
 │   ├── sample-quiz.html
 │   ├── sample-cover-sheet.html
 │   └── render-all.sh             ← bash script: HTML → PDF for every example
+├── docs/                         ← GitHub Pages site
+│   ├── index.html                ← interactive NVCC Brand Book
+│   └── nvcc-branding-showcase.pdf← combined sample PDF (all five artifacts)
 └── LICENSE                       ← MIT
 ```
 
