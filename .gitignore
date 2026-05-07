@@ -1,0 +1,13 @@
+# Rendered output (regenerate with examples/render-all.sh)
+examples/*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Build leftovers
+node_modules/
+__pycache__/
+*.pyc

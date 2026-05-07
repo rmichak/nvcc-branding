@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GEN 100 — Module 03 Assignment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../references/handout-styles.css">
+<style>
+  @page { size: letter; margin: 0; }
+</style>
+</head>
+<body>
+
+<div class="doc-frame">
+  <div class="topbar"></div>
+  <header>
+    <div>
+      <div class="course-line">GEN 100 · Module 03 · Assignment</div>
+      <div class="doc-title">Author a Branded Handout</div>
+      <div class="doc-subtitle">Apply the NVCC brand kit to a one-page artifact of your choice.</div>
+    </div>
+    <div class="meta-pill">25 pts · Due Sun Mar 15</div>
+  </header>
+
+  <main>
+    <h2>Purpose</h2>
+    <p>Faculty across the college share a single visual identity. This week you will apply that identity to a small artifact — a one-page handout for a course you teach (or a hypothetical one). The goal is muscle memory: by the end you should be able to spin up a branded document in under fifteen minutes.</p>
+
+    <h2>What you will build</h2>
+    <p>One HTML file that renders to a single-page PDF. The artifact must include:</p>
+    <ul>
+      <li>The NOVA topbar with the hard 70/30 gradient</li>
+      <li>A course-line eyebrow, doc-title, and meta-pill in the header</li>
+      <li>At least two body sections with green H2 headings</li>
+      <li>One concept-box callout (info, warning, or success)</li>
+      <li>The footer line <code>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</code> with the NOVA logo</li>
+    </ul>
+
+    <h2 class="part-header">Part 1 — Setup</h2>
+    <ol>
+      <li>Clone <code>github.com/rmichak/nvcc-branding</code> or download the zip.</li>
+      <li>Copy <code>references/handout-templates.html</code> as your starting point.</li>
+      <li>Inline <code>references/handout-styles.css</code> or link it via a <code>&lt;link rel="stylesheet"&gt;</code>.</li>
+      <li>Place <code>nova-logo.svg</code> next to your HTML (or in an <code>assets/</code> subfolder).</li>
+    </ol>
+
+    <h2 class="part-header">Part 2 — Author the content</h2>
+    <ol>
+      <li>Replace every <code>{{PLACEHOLDER}}</code> with your real course code, name, and module info.</li>
+      <li>Write a short Purpose paragraph (3–4 sentences max).</li>
+      <li>Add a Steps section with at least four numbered items.</li>
+      <li>Add one <code>.doc-callout</code> — pick the variant that fits your content best.</li>
+    </ol>
+
+    <div class="doc-callout">
+      <strong>Hint.</strong> Use the example artifacts in this repo's <code>examples/</code> directory as a working starting point. Open the rendered PDFs to see what the result should look like.
+    </div>
+
+    <div class="doc-callout warning">
+      <strong>Don't override the brand colors.</strong> Stick to the NOVA green and gold tokens from <code>brand-tokens.md</code>. Substituting Bootstrap blue or Tailwind sky is an automatic deduction.
+    </div>
+
+    <h2>Submit</h2>
+    <ol>
+      <li>Render your HTML to PDF using headless Chrome (see the README for the one-liner).</li>
+      <li>Upload <strong>both</strong> the HTML source and the rendered PDF to Canvas.</li>
+      <li>In the comment box, name the course and audience your artifact targets.</li>
+    </ol>
+
+    <h2>Rubric</h2>
+    <table class="rubric">
+      <thead>
+        <tr><th>Criterion</th><th>Points</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Topbar gradient is hard 70/30 (no blend)</td><td class="points">5</td></tr>
+        <tr><td>Header includes course-line, doc-title, and meta-pill</td><td class="points">5</td></tr>
+        <tr><td>At least two H2 body sections in NOVA green</td><td class="points">5</td></tr>
+        <tr><td>One concept-box callout, correct variant for the content</td><td class="points">3</td></tr>
+        <tr><td>Footer line and logo present and correct</td><td class="points">2</td></tr>
+        <tr><td>Renders cleanly to a single-page PDF</td><td class="points">5</td></tr>
+        <tr><td><strong>Total</strong></td><td class="points"><strong>25</strong></td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <div class="footer">
+    <div>GEN 100 — Generic Course · NOVA</div>
+    <div class="brand-mark">
+      <img src="../references/assets/nova-logo.svg" alt="NOVA" />
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

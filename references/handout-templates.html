@@ -1,0 +1,242 @@
+<!--
+  NVCC Handout Templates — copy-paste reference.
+  Pair with handout-styles.css (inline in <style> or external).
+  Replace {{COURSE_CODE}}, {{COURSE_NAME}}, {{MODULE_NUMBER}} placeholders.
+-->
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE A: ASSIGNMENT HANDOUT                                           -->
+<!-- ====================================================================== -->
+<div class="doc-frame">
+  <div class="topbar"></div>
+  <header>
+    <div>
+      <div class="course-line">{{COURSE_CODE}} · {{MODULE_NUMBER}} · Assignment</div>
+      <div class="doc-title">{{ASSIGNMENT_TITLE}}</div>
+      <div class="doc-subtitle">{{ONE_LINE_DESCRIPTION}}</div>
+    </div>
+    <div class="meta-pill">{{POINTS}} pts · Due {{DUE_DATE}}</div>
+  </header>
+
+  <main>
+    <h2>Purpose</h2>
+    <p>Why this assignment exists in plain English. Tie it to a real-world task and the larger course arc.</p>
+
+    <h2>What you will build</h2>
+    <p>Concrete deliverable. Filenames, expected output, scope.</p>
+    <pre class="code">$ python port_scan.py
+Scanning scanme.nmap.org...
+  22  open
+  80  open
+ 443  open</pre>
+
+    <h2 class="part-header">Part 1 — Setup</h2>
+    <ol>
+      <li>Clone the starter from <code>github.com/.../starter</code></li>
+      <li>Open <code>port_scan.py</code> in VS Code</li>
+      <li>Read the TODO comments before writing anything</li>
+    </ol>
+
+    <h2 class="part-header">Part 2 — Implementation</h2>
+    <ol>
+      <li>Define <code>is_open(host, port)</code> — see hint below</li>
+      <li>Loop the port range and call your function</li>
+      <li>Print only open ports, formatted as the example shows</li>
+    </ol>
+
+    <div class="doc-callout">
+      <strong>Hint.</strong> Use <code>socket.create_connection</code> with a 2-second timeout.
+      Wrap it in <code>try / except OSError</code>.
+    </div>
+
+    <div class="doc-callout warning">
+      <strong>Don't scan hosts you don't own.</strong> Use <code>scanme.nmap.org</code> for testing —
+      it's the only public host that consents to scanning.
+    </div>
+
+    <h2>Submit</h2>
+    <ol>
+      <li>Save your final <code>port_scan.py</code></li>
+      <li>Commit and push to your private repo</li>
+      <li>Paste the repo URL into Canvas</li>
+    </ol>
+
+    <h2>Rubric</h2>
+    <table class="rubric">
+      <thead>
+        <tr><th>Criterion</th><th>Points</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Function defined with two parameters and a return value</td><td class="points">10</td></tr>
+        <tr><td>Loop calls the function across the port range</td><td class="points">5</td></tr>
+        <tr><td>Output matches the format shown</td><td class="points">5</td></tr>
+        <tr><td>Code runs without errors and uses a timeout</td><td class="points">5</td></tr>
+        <tr><td><strong>Total</strong></td><td class="points"><strong>25</strong></td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <div class="footer">
+    <div>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</div>
+    <div class="brand-mark">
+      <img src="assets/nova-logo.svg" alt="NOVA" />
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE B: MODULE COVER SHEET                                           -->
+<!-- ====================================================================== -->
+<div class="doc-frame">
+  <div class="topbar"></div>
+  <header>
+    <div>
+      <div class="course-line">{{COURSE_CODE}} · {{MODULE_NUMBER}}</div>
+      <div class="doc-title">{{MODULE_TITLE}}</div>
+      <div class="doc-subtitle">Week of {{WEEK_RANGE}}</div>
+    </div>
+    <div class="meta-pill">Module {{N}} of {{TOTAL}}</div>
+  </header>
+
+  <main>
+    <h2>Learning Objectives</h2>
+    <ul class="cover-objectives">
+      <li>Define and call a function with parameters and a return value</li>
+      <li>Distinguish local vs. global variable scope</li>
+      <li>Decompose a script into reusable functions</li>
+    </ul>
+
+    <h2>This Week</h2>
+    <table class="rubric">
+      <thead>
+        <tr><th>Day</th><th>Activity</th><th>Reading / Submission</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Mon</td><td>Lecture — Defining Functions</td><td>OpenStax §5.1</td></tr>
+        <tr><td>Wed</td><td>Lab — In-class scanner build</td><td>Bring your laptop</td></tr>
+        <tr><td>Sun</td><td>Assignment due</td><td>Canvas, 11:59 PM</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Resources</h2>
+    <ul>
+      <li>Slides: <code>module-05-functions/slides.pdf</code></li>
+      <li>Starter code: <code>github.com/.../starter</code></li>
+      <li>Office hours: Tue/Thu 4-5 PM, online</li>
+    </ul>
+  </main>
+
+  <div class="footer">
+    <div>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</div>
+    <div class="brand-mark">
+      <img src="assets/nova-logo.svg" alt="NOVA" />
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE C: STANDALONE RUBRIC                                            -->
+<!-- ====================================================================== -->
+<div class="doc-frame">
+  <div class="topbar"></div>
+  <header>
+    <div>
+      <div class="course-line">{{COURSE_CODE}} · {{MODULE_NUMBER}} · Rubric</div>
+      <div class="doc-title">{{ASSIGNMENT_TITLE}}</div>
+      <div class="doc-subtitle">Grading criteria — keep this for your records.</div>
+    </div>
+    <div class="meta-pill">{{POINTS}} pts</div>
+  </header>
+
+  <main>
+    <table class="rubric">
+      <thead>
+        <tr><th style="width:60%;">Criterion</th><th>Excellent</th><th>Adequate</th><th>Points</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Function structure (name, params, return)</td>
+          <td>All three present, named clearly</td>
+          <td>Function exists but missing return</td>
+          <td class="points">10</td>
+        </tr>
+        <tr>
+          <td>Output formatting</td>
+          <td>Exact match to spec</td>
+          <td>Information correct, format off</td>
+          <td class="points">5</td>
+        </tr>
+        <tr>
+          <td>Error handling (timeout, OSError)</td>
+          <td>Robust, no crashes</td>
+          <td>Crashes on closed port</td>
+          <td class="points">5</td>
+        </tr>
+        <tr><td colspan="3"><strong>Total</strong></td><td class="points"><strong>{{POINTS}}</strong></td></tr>
+      </tbody>
+    </table>
+
+    <div class="doc-callout">
+      <strong>Late policy.</strong> -10% per day, max 3 days. After 3 days, no submission accepted without prior arrangement.
+    </div>
+  </main>
+
+  <div class="footer">
+    <div>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</div>
+    <div class="brand-mark">
+      <img src="assets/nova-logo.svg" alt="NOVA" />
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE D: QUIZ PRINT                                                   -->
+<!-- ====================================================================== -->
+<div class="doc-frame">
+  <div class="topbar"></div>
+  <header>
+    <div>
+      <div class="course-line">{{COURSE_CODE}} · {{MODULE_NUMBER}} · Quiz</div>
+      <div class="doc-title">Functions & Scope — Quick Check</div>
+      <div class="doc-subtitle">Closed-book · 15 minutes · No collaboration</div>
+    </div>
+    <div class="meta-pill">10 pts</div>
+  </header>
+
+  <main>
+    <h3 style="margin-top:0;">Name: ____________________________________     Date: _______________</h3>
+
+    <div class="quiz-q">
+      <p><span class="q-num">1.</span> What does the keyword <code>def</code> do in Python? (2 pts)</p>
+      <div class="answer-lines"></div>
+      <div class="answer-lines"></div>
+    </div>
+
+    <div class="quiz-q">
+      <p><span class="q-num">2.</span> Given the function below, what does <code>greet("Sam")</code> return? (2 pts)</p>
+      <pre class="code">def greet(name):
+    print(f"Hello, {name}")</pre>
+      <div class="answer-lines"></div>
+    </div>
+
+    <div class="quiz-q">
+      <p><span class="q-num">3.</span> True or False: A variable defined inside a function is accessible everywhere in the program. (1 pt)</p>
+      <div class="answer-lines"></div>
+    </div>
+
+    <div class="quiz-q">
+      <p><span class="q-num">4.</span> Write a function <code>square(n)</code> that returns <code>n * n</code>. (5 pts)</p>
+      <div class="answer-lines"></div>
+      <div class="answer-lines"></div>
+      <div class="answer-lines"></div>
+      <div class="answer-lines"></div>
+    </div>
+  </main>
+
+  <div class="footer">
+    <div>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</div>
+    <div class="brand-mark">
+      <img src="assets/nova-logo.svg" alt="NOVA" />
+    </div>
+  </div>
+</div>

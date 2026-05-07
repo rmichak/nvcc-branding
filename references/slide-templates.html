@@ -1,0 +1,188 @@
+<!--
+  NVCC Slide Templates — copy-paste reference.
+  All slides assume:
+    1) <link rel="stylesheet" href="assets/nvcc-slides.css"> in <head>
+    2) <link> Google Fonts (Inter, JetBrains Mono, Caveat) in <head>
+    3) assets/nova-logo.svg available in the project
+  Replace {{COURSE_CODE}}, {{COURSE_NAME}}, {{MODULE_NUMBER}} placeholders.
+-->
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE 1: TITLE SLIDE                                                  -->
+<!-- ====================================================================== -->
+<div class="slide title-slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title" style="opacity:0">.</div>
+    <div class="slide-subtitle">{{COURSE_CODE}} · NOVA</div>
+  </div>
+  <div class="slide-body">
+    <img src="assets/nova-logo.svg" alt="NOVA" class="title-logo" />
+    <div class="module-label">{{MODULE_NUMBER}}</div>
+    <div class="big-title">{{MODULE_TITLE}}</div>
+    <div class="big-sub">{{ONE_LINE_DESCRIPTION}}</div>
+  </div>
+  <div class="slide-footer">
+    <span>{{COURSE_CODE}} — {{COURSE_NAME}} · Northern Virginia Community College</span>
+    <span class="page-num">1</span>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE 2: SECTION DIVIDER (between major parts)                        -->
+<!-- ====================================================================== -->
+<div class="slide section-slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title" style="opacity:0">.</div>
+    <div class="slide-subtitle">{{COURSE_CODE}} · {{MODULE_NUMBER}}</div>
+  </div>
+  <div class="slide-body">
+    <div>
+      <div class="section-eyebrow">Part 2 of 4 · OpenStax §X.Y</div>
+      <div class="section-title">RETURN<br/><span class="accent">VALUES</span></div>
+    </div>
+  </div>
+  <div class="slide-footer">
+    <span>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</span>
+    <span class="page-num">8</span>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE 3: CONTENT — TWO COLUMN (code left, bullets right)              -->
+<!-- ====================================================================== -->
+<div class="slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title">Defining a Function</div>
+    <div class="slide-subtitle">{{COURSE_CODE}} · {{MODULE_NUMBER}} · §X.Y</div>
+  </div>
+  <div class="slide-body">
+    <div class="col-left">
+      <div class="code-block">
+        <div><span class="comment"># scan_helpers.py</span></div>
+        <div><span class="keyword">def</span> <span class="func">is_open</span>(<span class="variable">host</span>, <span class="variable">port</span>):</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">try</span>:</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="variable">socket</span>.<span class="func">create_connection</span>((<span class="variable">host</span>, <span class="variable">port</span>), <span class="number">2</span>)</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">return</span> <span class="number">True</span></div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">except</span> <span class="func">OSError</span>:</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">return</span> <span class="number">False</span></div>
+      </div>
+    </div>
+    <div class="col-right">
+      <ul class="bullet-list">
+        <li><strong><code>def</code></strong> introduces a function</li>
+        <li>Parameters are <span class="hl">named inputs</span></li>
+        <li><strong><code>return</code></strong> sends a value back to the caller</li>
+        <li>Indentation is the body. <span class="hl">4 spaces.</span> Always.</li>
+      </ul>
+      <div class="concept-box">
+        <strong>Why functions?</strong> Same scan, called against 1024 ports — written once.
+      </div>
+    </div>
+  </div>
+  <div class="slide-footer">
+    <span>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</span>
+    <span class="page-num">11</span>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE 4: CONTENT — FULL WIDTH (tables, long lists, single column)     -->
+<!-- ====================================================================== -->
+<div class="slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title">Common Function Mistakes</div>
+    <div class="slide-subtitle">{{COURSE_CODE}} · {{MODULE_NUMBER}}</div>
+  </div>
+  <div class="slide-body full-width">
+    <div class="concept-box">
+      <strong>Functions don't run themselves.</strong> Defining a function with <code>def</code> only registers it. You still need a call to actually execute it.
+    </div>
+    <table class="slide-table">
+      <thead>
+        <tr><th>Mistake</th><th>Symptom</th><th>Fix</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Forgot to call it</td><td>Nothing prints</td><td>Add <code>scan(host, port)</code></td></tr>
+        <tr><td>Missing <code>return</code></td><td>Function returns <code>None</code></td><td>Add the <code>return</code> statement</td></tr>
+        <tr><td>Bad indentation</td><td><code>IndentationError</code></td><td>Use 4 spaces consistently</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="slide-footer">
+    <span>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</span>
+    <span class="page-num">12</span>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE 5: YOU TRY IT! (hands-on exercise prompt)                       -->
+<!-- ====================================================================== -->
+<div class="slide try-slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div>
+      <div class="try-badge">You Try It</div>
+      <div class="slide-title">Write a Range Scanner</div>
+    </div>
+    <div class="slide-subtitle">{{COURSE_CODE}} · {{MODULE_NUMBER}}</div>
+  </div>
+  <div class="slide-body">
+    <div class="col-left">
+      <ul class="bullet-list">
+        <li>Start from <code>is_open(host, port)</code></li>
+        <li>Loop ports <code>20..100</code> against <code>scanme.nmap.org</code></li>
+        <li>Print only the <span class="hl">open</span> ports</li>
+        <li>Time-box: <strong>8 minutes</strong></li>
+      </ul>
+    </div>
+    <div class="col-right">
+      <div class="code-block light">
+        <div><span class="comment"># Skeleton</span></div>
+        <div><span class="keyword">for</span> <span class="variable">p</span> <span class="keyword">in</span> <span class="func">range</span>(<span class="number">20</span>, <span class="number">101</span>):</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="comment"># your code here</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-footer">
+    <span>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</span>
+    <span class="page-num">14</span>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- TEMPLATE 6: BIG IDEA (centered statement, concept emphasis)              -->
+<!-- ====================================================================== -->
+<div class="slide big-idea">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title" style="opacity:0">.</div>
+    <div class="slide-subtitle">{{COURSE_CODE}} · {{MODULE_NUMBER}}</div>
+  </div>
+  <div class="slide-body">
+    <div class="eyebrow">The Big Idea</div>
+    <div class="big-statement">Code you can't reuse is code you'll rewrite.</div>
+    <div class="big-sub">A function is a contract: name, inputs, output. Once it's solid, every later script gets shorter.</div>
+  </div>
+  <div class="slide-footer">
+    <span>{{COURSE_CODE}} — {{COURSE_NAME}} · NOVA</span>
+    <span class="page-num">17</span>
+  </div>
+</div>
+
+<!--
+  RED HANDWRITTEN ANNOTATION — overlay on any slide
+  Position with absolute coords. One per slide max.
+-->
+<div class="slide">
+  <!-- ... slide chrome ... -->
+  <div class="slide-body">
+    <div class="annotation" style="top: 120px; right: 60px;">
+      Watch out — this returns None!
+    </div>
+    <!-- ... content ... -->
+  </div>
+</div>

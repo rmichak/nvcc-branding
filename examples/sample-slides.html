@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GEN 100 — Module 03 — Brand Demo Deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../references/assets/nvcc-slides.css">
+</head>
+<body>
+
+<!-- ============================================================
+     SLIDE 1 — TITLE
+     ============================================================ -->
+<div class="slide title-slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title" style="opacity:0">.</div>
+    <div class="slide-subtitle">GEN 100 · NOVA</div>
+  </div>
+  <div class="slide-body">
+    <img src="../references/assets/nova-logo.svg" alt="NOVA" class="title-logo" />
+    <div class="module-label">MODULE 03</div>
+    <div class="big-title">The Brand,<br/>Demonstrated</div>
+    <div class="big-sub">A six-slide tour of the NVCC slide system, presented in the brand it teaches.</div>
+  </div>
+  <div class="slide-footer">
+    <span>GEN 100 — Generic Course · Northern Virginia Community College</span>
+    <span class="page-num">1</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     SLIDE 2 — SECTION DIVIDER
+     ============================================================ -->
+<div class="slide section-slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title" style="opacity:0">.</div>
+    <div class="slide-subtitle">GEN 100 · MODULE 03</div>
+  </div>
+  <div class="slide-body">
+    <div>
+      <div class="section-eyebrow">Part 1 of 4 · Foundations</div>
+      <div class="section-title">DESIGN<br/><span class="accent">TOKENS</span></div>
+    </div>
+  </div>
+  <div class="slide-footer">
+    <span>GEN 100 — Generic Course · NOVA</span>
+    <span class="page-num">2</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     SLIDE 3 — TWO-COLUMN CONTENT (code + bullets)
+     ============================================================ -->
+<div class="slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title">The Topbar Gradient</div>
+    <div class="slide-subtitle">GEN 100 · MODULE 03 · §1.1</div>
+  </div>
+  <div class="slide-body">
+    <div class="col-left">
+      <div class="code-block">
+        <div><span class="comment">/* The brand signature */</span></div>
+        <div><span class="variable">background</span>: <span class="func">linear-gradient</span>(</div>
+        <div>&nbsp;&nbsp;<span class="number">90deg</span>,</div>
+        <div>&nbsp;&nbsp;<span class="keyword">var</span>(--nova-green) <span class="number">0%</span>,</div>
+        <div>&nbsp;&nbsp;<span class="keyword">var</span>(--nova-green) <span class="number">70%</span>,</div>
+        <div>&nbsp;&nbsp;<span class="keyword">var</span>(--nova-gold)  <span class="number">70%</span>,</div>
+        <div>&nbsp;&nbsp;<span class="keyword">var</span>(--nova-gold)  <span class="number">100%</span></div>
+        <div>);</div>
+      </div>
+    </div>
+    <div class="col-right">
+      <ul class="bullet-list">
+        <li>Two stops at <span class="hl">70%</span> create the hard split.</li>
+        <li>Never blend the colors smoothly — that breaks the brand.</li>
+        <li>8px tall on slides, 10px tall on handouts.</li>
+        <li>The same gradient lives at the top of every artifact.</li>
+      </ul>
+      <div class="concept-box">
+        <strong>Why the hard split?</strong> NOVA's wordmark uses an identical green-and-gold pairing. The 70/30 echoes the wordmark's proportions.
+      </div>
+    </div>
+  </div>
+  <div class="slide-footer">
+    <span>GEN 100 — Generic Course · NOVA</span>
+    <span class="page-num">3</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     SLIDE 4 — FULL WIDTH (table)
+     ============================================================ -->
+<div class="slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title">The Six Slide Types</div>
+    <div class="slide-subtitle">GEN 100 · MODULE 03</div>
+  </div>
+  <div class="slide-body full-width">
+    <div class="concept-box">
+      <strong>One deck, six containers.</strong> Use the right one for the job — variety keeps a long lecture awake.
+    </div>
+    <table class="slide-table">
+      <thead>
+        <tr><th>Slide type</th><th>CSS class</th><th>Use it for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Title</td><td><code>.title-slide</code></td><td>Opening cover with module label and one-line description.</td></tr>
+        <tr><td>Section divider</td><td><code>.section-slide</code></td><td>Transition between major parts. One word in green accent.</td></tr>
+        <tr><td>Two-column content</td><td><em>(default)</em></td><td>Code on the left, bullets or a concept-box on the right.</td></tr>
+        <tr><td>Full-width content</td><td><code>.slide-body.full-width</code></td><td>Tables, long lists, single-column flow.</td></tr>
+        <tr><td>You Try It</td><td><code>.try-slide</code></td><td>Hands-on prompt. Green-tinted background, gold try-badge.</td></tr>
+        <tr><td>Big Idea</td><td><code>.big-idea</code></td><td>Centered statement. The line you want them to remember.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="slide-footer">
+    <span>GEN 100 — Generic Course · NOVA</span>
+    <span class="page-num">4</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     SLIDE 5 — YOU TRY IT
+     ============================================================ -->
+<div class="slide try-slide">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div>
+      <div class="try-badge">You Try It</div>
+      <div class="slide-title">Author a Branded Slide</div>
+    </div>
+    <div class="slide-subtitle">GEN 100 · MODULE 03</div>
+  </div>
+  <div class="slide-body">
+    <div class="col-left">
+      <ul class="bullet-list">
+        <li>Open <code>references/slide-templates.html</code>.</li>
+        <li>Copy the <strong>two-column content</strong> template.</li>
+        <li>Replace placeholders with content for a course you teach.</li>
+        <li>Render to PDF using headless Chrome.</li>
+        <li>Time-box: <strong>10 minutes</strong>.</li>
+      </ul>
+    </div>
+    <div class="col-right">
+      <div class="code-block light">
+        <div><span class="comment"># render command</span></div>
+        <div><span class="variable">chrome</span> --headless=new \</div>
+        <div>&nbsp;&nbsp;--print-to-pdf=<span class="string">out.pdf</span> \</div>
+        <div>&nbsp;&nbsp;<span class="string">"file://$(pwd)/your.html"</span></div>
+      </div>
+      <div class="concept-box">
+        <strong>Tip.</strong> Open the rendered PDF in Preview — pages should match the original 1280×720 ratio.
+      </div>
+    </div>
+  </div>
+  <div class="slide-footer">
+    <span>GEN 100 — Generic Course · NOVA</span>
+    <span class="page-num">5</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     SLIDE 6 — BIG IDEA
+     ============================================================ -->
+<div class="slide big-idea">
+  <div class="slide-topbar"></div>
+  <div class="slide-header">
+    <div class="slide-title" style="opacity:0">.</div>
+    <div class="slide-subtitle">GEN 100 · MODULE 03</div>
+  </div>
+  <div class="slide-body">
+    <div class="eyebrow">The Big Idea</div>
+    <div class="big-statement">A consistent brand makes you predictable — in the best way.</div>
+    <div class="big-sub">Students stop noticing your slides and start noticing your ideas. That's the goal.</div>
+  </div>
+  <div class="slide-footer">
+    <span>GEN 100 — Generic Course · NOVA</span>
+    <span class="page-num">6</span>
+  </div>
+</div>
+
+</body>
+</html>

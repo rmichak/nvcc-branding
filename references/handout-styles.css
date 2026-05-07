@@ -1,0 +1,251 @@
+/*
+  NVCC Handout Styles — inline this into <style> at the top of any
+  assignment, rubric, quiz, or cover-sheet HTML. Pairs with the brand
+  tokens from nvcc-slides.css (or copy the :root block below).
+
+  Width 820px is tuned for 8.5"x11" letter print with 1" margins.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap');
+
+:root {
+  --nova-green: #14662f;
+  --nova-green-dark: #0f4d24;
+  --nova-green-light: #e8f3ec;
+  --nova-gold: #cc9900;
+  --nova-gold-light: #fdf6e3;
+  --ink: #111827;
+  --ink-muted: #4b5563;
+  --ink-faint: #9ca3af;
+  --line: #e5e7eb;
+  --code-bg: #1e293b;
+  --red: #c2282d;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f5f5;
+  color: var(--ink);
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+.doc-frame {
+  width: 820px;
+  background: #fff;
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+  line-height: 1.6;
+  box-shadow: 0 0 24px rgba(0,0,0,0.06);
+}
+
+.doc-frame .topbar {
+  height: 10px;
+  background: linear-gradient(90deg,
+    var(--nova-green) 0%,
+    var(--nova-green) 70%,
+    var(--nova-gold) 70%,
+    var(--nova-gold) 100%);
+}
+
+.doc-frame header {
+  padding: 36px 56px 28px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.doc-frame .course-line {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--nova-green);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.doc-frame .doc-title {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.doc-frame .doc-subtitle {
+  font-size: 15px;
+  color: var(--ink-muted);
+  font-weight: 400;
+}
+
+.doc-frame .meta-pill {
+  background: var(--nova-green-light);
+  border: 1px solid var(--nova-green);
+  color: var(--nova-green-dark);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.doc-frame main { padding: 24px 56px 48px; }
+
+.doc-frame h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--nova-green-dark);
+  margin: 36px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--nova-green);
+}
+
+.doc-frame h2.part-header {
+  font-size: 20px;
+  background: var(--nova-green);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 4px;
+  border-bottom: none;
+  margin-top: 28px;
+}
+
+.doc-frame h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 24px 0 8px;
+}
+
+.doc-frame h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--nova-green);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 18px 0 8px;
+}
+
+.doc-frame p { font-size: 15px; margin: 0 0 12px; }
+.doc-frame ol, .doc-frame ul { padding-left: 22px; margin: 0 0 14px; }
+.doc-frame li { font-size: 15px; margin-bottom: 6px; }
+
+.doc-frame code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.92em;
+  background: var(--nova-green-light);
+  color: var(--nova-green-dark);
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "calt" 0, "clig" 0;
+}
+
+.doc-frame pre.code {
+  background: var(--code-bg);
+  color: #e2e8f0;
+  padding: 16px 20px;
+  border-radius: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow: hidden;
+  margin: 0 0 14px;
+  white-space: pre;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "calt" 0, "clig" 0;
+}
+
+.doc-frame .doc-callout {
+  background: var(--nova-green-light);
+  border-left: 4px solid var(--nova-green);
+  border-radius: 0 6px 6px 0;
+  padding: 12px 16px;
+  font-size: 14px;
+  color: var(--nova-green-dark);
+  margin-bottom: 14px;
+}
+.doc-frame .doc-callout.warning {
+  background: var(--nova-gold-light);
+  border-left-color: var(--nova-gold);
+  color: #7c5200;
+}
+
+.doc-frame table.rubric {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+.doc-frame table.rubric th {
+  text-align: left;
+  padding: 10px 14px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  background: var(--nova-green);
+}
+.doc-frame table.rubric td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.doc-frame table.rubric tr:nth-child(even) td { background: #f9fafb; }
+.doc-frame table.rubric td.points {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  color: var(--nova-green);
+  text-align: center;
+  width: 70px;
+}
+
+.doc-frame .footer {
+  padding: 20px 56px 28px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: var(--ink-faint);
+}
+.doc-frame .footer .brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.doc-frame .footer img { height: 18px; }
+
+/* Quiz print: numbered question + answer-line spacing */
+.quiz-q { margin-bottom: 22px; }
+.quiz-q .q-num {
+  font-weight: 700;
+  color: var(--nova-green);
+  margin-right: 8px;
+}
+.quiz-q .answer-lines {
+  border-bottom: 1px solid var(--ink-faint);
+  margin-top: 10px;
+  height: 22px;
+}
+.quiz-q .answer-lines + .answer-lines { margin-top: 22px; }
+
+/* Cover-sheet large objectives list */
+.cover-objectives {
+  background: var(--nova-green-light);
+  border-left: 4px solid var(--nova-green);
+  border-radius: 0 6px 6px 0;
+  padding: 18px 22px;
+  margin: 18px 0;
+}
+.cover-objectives li { font-size: 16px; }
+
+@media print {
+  body { background: #fff; padding: 0; }
+  .doc-frame { box-shadow: none; width: 100%; }
+}
